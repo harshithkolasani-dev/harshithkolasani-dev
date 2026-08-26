@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi there, I'm Harshith Kolasani 👋
 
-<!--
-**harshithkolasani-dev/harshithkolasani-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! Here's a little about me:
 
-Here are some ideas to get you started:
+* 🎓 I'm currently a **Grade 12 Student, Founder, and Builder** exploring AI, EdTech, and platform ecosystems.
+* 💻 Passionate young developer building impactful real-world applications from idea to live deployment.
+* 🚀 Creator of projects like **Bharat Bot AI**, **Cohort Connect**, **Strider Connect**, and **Scam Shield**.
+* 🌟 Exploring new technologies and always looking to expand my skill set.
+* 🤝 I'm looking to collaborate on web development and AI projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔗 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshith-kolasani-7a6b1b354/)
+[![Website](https://img.shields.io/badge/Website-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://harshithkolasani.vercel.app/)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kolasaniharshith@gmail.com)
